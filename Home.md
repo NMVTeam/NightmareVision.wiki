@@ -8,8 +8,8 @@ If you have a question and it isn't covered in this Wiki, please DM me on discor
 
 > [Chart Editor](https://github.com/DuskieWhy/NightmareVision/wiki/Chart-Editor)
 
-> [Optimizations](https://github.com/DuskieWhy/NightmareVision/wiki/Optimizations)
-
 > [HScript Documentation](https://github.com/DuskieWhy/NightmareVision/wiki/HScript)
+
+> [Basic Modding](https://github.com/DuskieWhy/NightmareVision/wiki/Basic-Modding)
 
 THIS IS ALL WIP DONT KILL ME
