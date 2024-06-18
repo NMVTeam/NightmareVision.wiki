@@ -1,17 +1,16 @@
 The optimizations made to this engine are very substantial, and are a big pointer in its favor. The source code (without any content in the `content` folder) is less than 50MB, and running it yields low memory usage. 
 
-
-### **Here's an example of the memory optimizations compared to Psych Engine**
+### Example
 
 Both screenshots are from loading Dadbattle on hard difficulty.
 
-Psych:
+**Psych**:
 
-![](https://github.com/evilfuck/images/blob/main/badmem.png)
+> ![](https://github.com/evilfuck/images/blob/main/badmem.png)
 
-NightmareVision:
+**NightmareVision**:
 
-![](https://github.com/evilfuck/images/blob/main/sigmamem.png)
+> ![](https://github.com/evilfuck/images/blob/main/sigmamem.png)
 
 ***
 
