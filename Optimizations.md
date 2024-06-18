@@ -1,7 +1,5 @@
 The optimizations made to this engine are very substantial, and are a big pointer in its favor. The source code (without any content in the `content` folder) is less than 50MB, and running it yields low memory usage. 
 
-### Example
-
 Both screenshots are from loading Dadbattle on hard difficulty.
 
 **Psych**:
