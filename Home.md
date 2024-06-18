@@ -6,5 +6,10 @@ On this first page, you'll find links to all the primary changes that have been 
 
 and more!
 
-[Chart Editor](https://github.com/DuskieWhy/NightmareVision/wiki/Chart-Editor)
-[Optimizations](https://github.com/DuskieWhy/NightmareVision/wiki/Optimizations)
+> [Chart Editor](https://github.com/DuskieWhy/NightmareVision/wiki/Chart-Editor)
+
+> [Optimizations](https://github.com/DuskieWhy/NightmareVision/wiki/Optimizations)
+
+> [HScript Documentation](https://github.com/DuskieWhy/NightmareVision/wiki/HScript)
+
+THIS IS ALL WIP DONT KILL ME
