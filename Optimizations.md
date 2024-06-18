@@ -2,7 +2,7 @@ The optimizations made to this engine are very substantial, and are a big pointe
 
 Both screenshots are from loading Dadbattle on hard difficulty.
 
-**Psych**:
+**Psych 0.6.3**:
 
 > ![](https://github.com/evilfuck/images/blob/main/badmem.png)
 
