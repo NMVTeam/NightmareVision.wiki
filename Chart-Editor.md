@@ -19,9 +19,11 @@ All you have to do is change the RGB values specified in the boxes, then click t
 
 
 After you've set those values, type in a new preset name in the box then click the button to the right to save it!
+
 ![](https://github.com/evilfuck/images/blob/main/newpreset.png)
 
 
 To load your presets, simply select one of the presets from the `Load Preset` drop-down.
+
 ![](https://github.com/evilfuck/images/blob/main/presetlist.png)
 
