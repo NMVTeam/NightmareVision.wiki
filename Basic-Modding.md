@@ -59,4 +59,55 @@ The scripts and stages use the PlayState specific functions, and all of those ar
 
 # Functions 
 
-its 1 am im so tired ill do this in the morning
+Below will list every function run for in-song scripts. All stage, event and song scripts have these functions available.
+
+**`onAddSpriteGroups()`**
+
+> This function is run when the stage, player groups, and stage foreground are added. To stop these objects from being added (for re-ordering), make the function return `Function_Stop`
+
+
+**`onCreate()`**
+
+> This function is run when PlayState is created, and before `super.create()` is called.
+
+**`onCreatePost()`**
+
+> This function is run when PlayState is created, and after `super.create()` is called. 
+
+
+**`onStartCountdown()`**
+
+> This function is run when the countdown begins before a song. To stop the countdown and song from beginning, make the function return `Function_Stop`.
+
+**`preReceptorGeneration()`**
+
+> This function is run before the player and opponent strum-lines are created.
+
+**`postReceptorGeneration(isStoryMode, skipArrowStartTween)`**
+
+> This function is run after the player and opponent strum-lines are created. The variable `isStoryMode` is a bool that returns whether the player is in story mode, and the `skipArrowStartTween` is a bool that returns whether to skip the arrows fading in and downwards at the start of the song.
+
+
+**`preModifierRegister()`**
+
+> This function is run before the Mod-Manager's Modifiers are registered.
+
+
+**`postModifierRegister()`**
+
+> I think you can guess
+
+**`onCountdownTick(tick)`**
+
+> This function is run every time the countdown.. counts.. down. The `tick` value is an integer that equals which goes up by one every time the function is run. 
+
+
+**`onSongStart()`**
+
+> This function is run when PlayState's song has begun.
+
+**`eventEarlyTrigger(eventName, value1, value2)`**
+
+> This function is run on the creation of PlayState, and runs every time the corresponding event is used in the song. This is mostly used to preload events that use assets not already created. 
+
+ill continue later, its 1am again
