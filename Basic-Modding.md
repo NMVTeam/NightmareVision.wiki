@@ -101,6 +101,10 @@ Within your stage folder, create your data and script files. Name both of them a
 
 
 ## Scripts
+Stage scripts are used to add objects and modify PlayState for every time the stage is used. Stage scripts work as both `.lua` and `.hx` files, simply follow the syntax of the respective language and it should work just fine.
+
+In order for your objects to be added to the stage itself, make sure you add your objects within the `onLoad` function!
+> ![image](https://github.com/user-attachments/assets/33912920-4a2f-4619-ae50-0e10c3b64923)
 
 ## Data JSONs
 The data JSONs control some specific aspects of the script, including but not limited to:
