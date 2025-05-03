@@ -3,3 +3,4 @@
 This is the home page for everything Nightmare Vision! Here you will find links to multiple different pages that explain most of the functions and features of the engine. 
 
 * [Basic Modding](https://github.com/DuskieWhy/NightmareVision/wiki/Basic-Modding)
+* [Note Skins](https://github.com/DuskieWhy/NightmareVision/wiki/Note-Skins)
