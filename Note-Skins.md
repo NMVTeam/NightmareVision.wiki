@@ -1,0 +1,91 @@
+On this page you will find information regarding how Nightmare Vision handles different note skins. You will find that note skins are handled *very* different to other engines, so read this if you ever come across some confusion or trouble!
+
+
+# Basics
+To start, in any song, press 9 to enter the Note Skin Editor.
+
+![image](https://github.com/user-attachments/assets/a16208f8-aae2-48a4-990f-8b95f5c88267)
+
+In the editor, there are three separate modes. **Strums, Splashes, and Notes**. You can switch between the three by pressing `TAB` on your keyboard.
+
+You can move the camera position by pressing `I, J, K, L` on your keyboard, and you can change the zoom of the camera by pressing `Q` and `E`.
+
+![ezgif-8f36a23eb9de18](https://github.com/user-attachments/assets/dac22468-d0b1-4d45-9695-d49ac5bc4e88)
+![ezgif-8387a38f77a6f7](https://github.com/user-attachments/assets/559e4caf-0ca9-4d7b-a28d-8f3cf23aec32)
+
+You can reset the camera position / zoom by changing tabs, or pressing `R` on your keyboard.
+
+# Textures & General Settings
+In the UI box in the top right, there is a tab entitled `Textures & Settings`. This tab controls texture files for the **strums, notes, and note splashes**, along with other settings like the **skin name, key count, and quant controls**. Below are instructions on what each box means, what they do, and what to do with them.
+
+## Dropdown
+The dropdown displays all currently available note skins. 
+> ![image](https://github.com/user-attachments/assets/a9dba344-327f-4d27-8a9c-126edb5557ba)
+
+To change which skin you are currently editing, simply click on which ever skin name you want to change to. 
+> ![ezgif-896c065fdd1759](https://github.com/user-attachments/assets/f0253d1d-5753-480f-aa48-339dc1b357c3)
+
+## Texture text fields
+The text fields control the respective textures for their title. 
+> ![image](https://github.com/user-attachments/assets/9045bb87-2364-4cb0-ab35-c601c947447f)
+
+Change what is in the text field to change its texture, then press `Reload Textures` to change the texture.
+> ![ezgif-8aba3b51d6042a](https://github.com/user-attachments/assets/65e151e1-1e1f-4c04-bf82-9287d7098ef1)
+> > **NOTE:** When you click `Reload Textures`, a small popup will appear warning you about the textures. This is so you can double check your text fields to be sure your names are valid and do not lead to a non-existant path. Simply press `OK` to move past this message and reload the textures,
+
+> > ![image](https://github.com/user-attachments/assets/87c446ba-7d9b-40f7-a8f7-be69d7d5cdf9)
+
+## Key / Lane counter
+These counters are used to control how many keys/lanes are displayed and/or used in your note skin. 
+
+### Key counter
+Adding to the key counter adds another key into your note skin. The respective key is only used if your note skin is used on a song with the same amount of keys, so there is no need to make multiple note skins off of the same sprite sheet just to control the amount of keys.
+
+When adding another key, it will copy your first key's animation to prevent a crash. Simply edit the animations via the `Animation` tab in order to correct such. 
+> ![ezgif-8532b4d42236cb](https://github.com/user-attachments/assets/b6304931-f064-473a-9177-f4da5603036c)
+
+### Lane counter
+Adding to the lane counter displays another lane, and its texture relies on the Opponent texture (if the player and opponent textures are different).
+> ![ezgif-86eabdb655d3c2](https://github.com/user-attachments/assets/d2649d73-6d1d-481f-8afc-76a0a61a6b92)
+
+
+
+
+# Strums
+
+## Basics
+When in the strums editing mode, you can click on the individual strums to select them. When selected, you can press `W` and `S` to scroll through the separate animations.
+
+> ![ezgif-84161e9a0aa532](https://github.com/user-attachments/assets/f3519264-b0b2-488a-b8b3-c783fb10ef74)
+
+When an animation is selected, you can press the arrow keys to offset the specific animation in the direction pressed. If you hold shift while pressing arrow keys, it will shift the arrows 10 pixels instead of 1 pixel.
+
+> ![ezgif-8f02f39dc9aacf](https://github.com/user-attachments/assets/e05893d0-33ee-4717-8aa9-740c8b256d72)
+
+To the right of the screen, there is a text field that displays the names of every animation and their offsets. The text field updates as you shift each animation. 
+
+> ![image](https://github.com/user-attachments/assets/ede288d1-fb6f-4318-9562-abe2dbce469f)
+
+## Adding Animations
+To add animations, click on the animation tab in the UI box in the top right. Type the new animation name in the `Animation Name` field, and type the animation name on the skin's XML in the `Animation on .XML / .TXT file` box.
+
+You can ignore the `color` field, that is only used for notes.
+
+> ![image](https://github.com/user-attachments/assets/0a3a8d39-50dc-45f7-af4c-5aef1cab65c6)
+
+Click the `Add/Update` button to add the animation. Once added, the new animation should appear in the dropdown box above.
+
+> ![image](https://github.com/user-attachments/assets/56491e2a-9994-4a5f-8e57-cb762e82cb59)
+
+
+## Removing animations
+
+Select the animation you want to remove from the dropdown. Then, click the `Remove` button. The animation should then be removed.
+
+> ![ezgif-8569aefa7e0728](https://github.com/user-attachments/assets/dd7f79d5-ee8b-4474-93da-8d1553f0f006)
+
+
+# Splashes
+
+# Notes
+
