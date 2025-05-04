@@ -86,6 +86,27 @@ Select the animation you want to remove from the dropdown. Then, click the `Remo
 
 
 # Splashes
+## Basics
+When in the splash editing mode, you can click on the strums below to select the splash. When clicked, the splashes will play their animation and will be marked as selected. 
+> ![ezgif-2caad1839689ab](https://github.com/user-attachments/assets/93bbca42-ccbd-4aeb-96c0-aabd849fb03e)
 
-# Notes
+When a splash is selected, you can press the arrow keys to offset the specific animation in the direction pressed. If you hold shift while pressing arrow keys, it will shift the arrows 10 pixels instead of 1 pixel.
+> ![ezgif-20963a4f93adf3](https://github.com/user-attachments/assets/21a9ab65-99be-4356-a4c9-132a5a72ea00)
 
+To the right of the screen, there is a text field that displays the currently selected splash. 
+> ![image](https://github.com/user-attachments/assets/85739308-593a-41c5-bb95-ba2c4000a723)
+
+## Adding splashes
+To add a note splash animation, go to the `Animation` tab in the UI box. In the `Animation Name` text box, type `note` and then a number corresponding to which note the splash belongs to. Then, in the `Animation on .XML / .TXT file` box, type the animation name from the .xml / .txt
+
+You can ignore the `color` field, that is only used for notes.
+> ![image](https://github.com/user-attachments/assets/65352879-da1d-41ea-bef8-08c101617c18)
+
+Click the `Add/Update` button to add the animation. Once added, the new animation should appear in the dropdown box above. 
+> ![image](https://github.com/user-attachments/assets/d2f995ab-3849-4dfe-9353-e1348a73cbf3)
+
+If your splash belongs to a key above 4, you will need to add another key for your splash to display in the editor. You can do this by clicking the `+` sign on the `Key Count` stepper in the Textures & Settings tab, then clicking on the newly added key. 
+
+## Removing splashes
+Select the animation you want to remove from the dropdown. Then, click the `Remove` button. The animation should then be removed. 
+> ![ezgif-22946a4908755a](https://github.com/user-attachments/assets/ed1ffadf-7875-46e6-a741-f85bba09c3ff)
