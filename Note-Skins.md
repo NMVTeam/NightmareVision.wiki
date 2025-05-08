@@ -48,8 +48,26 @@ When adding another key, it will copy your first key's animation to prevent a cr
 Adding to the lane counter displays another lane, and its texture relies on the Opponent texture (if the player and opponent textures are different).
 > ![ezgif-86eabdb655d3c2](https://github.com/user-attachments/assets/d2649d73-6d1d-481f-8afc-76a0a61a6b92)
 
+# Quant Settings
+## Assets
+For your quant skin to be properly colored in game, make sure your note assets are colored to match RGB 255, 0, 0.
+> ![image](https://github.com/user-attachments/assets/eb7bb759-852d-46f6-801d-b1bf74c6b80a)
 
 
+## Enabling a Quant Skin Variant
+To enable a quant skin variant, go to the `Textures & Settings` tab and enable `HAS quants`.
+> ![image](https://github.com/user-attachments/assets/d0f24c29-d113-4e90-9cdb-4c283b242f82)
+
+## Quant skin variant
+For your quant skin to load in game, make sure your skin has the prefix `QUANT` before the file name.
+> ![image](https://github.com/user-attachments/assets/7c107945-ba6b-4e57-a8e1-b7c6ca9217fa)
+
+Make sure `IS quants` check box is checked in the `Textures & Settings` tab.
+> ![image](https://github.com/user-attachments/assets/83a21ff6-c740-4c79-b7f6-f8418886191e)
+
+
+
+# Pixel Settings
 
 # Strums
 
@@ -108,5 +126,27 @@ Click the `Add/Update` button to add the animation. Once added, the new animatio
 If your splash belongs to a key above 4, you will need to add another key for your splash to display in the editor. You can do this by clicking the `+` sign on the `Key Count` stepper in the Textures & Settings tab, then clicking on the newly added key. 
 
 ## Removing splashes
-Select the animation you want to remove from the dropdown. Then, click the `Remove` button. The animation should then be removed. 
+Select the animation you want to remove from the drop down. Then, click the `Remove` button. The animation should then be removed. 
 > ![ezgif-22946a4908755a](https://github.com/user-attachments/assets/ed1ffadf-7875-46e6-a741-f85bba09c3ff)
+
+# Notes
+## Basics
+When in the note editing mode, you can click individual notes to select them. When selected, you can press the arrow keys to offset the snote in the direction pressed. If you hold shift while pressing arrow keys, it will shift the arrows 10 pixels instead of 1 pixel.
+> ![ezgif-8f471257e2cc84](https://github.com/user-attachments/assets/19ed6d56-eef9-41ad-9fc4-23eabde2c433)
+
+To the right of the screen, there is a text field that displays the name of the currently selected note and its offsets.. The text field updates as you shift the selected note / select another note.
+> ![image](https://github.com/user-attachments/assets/64c19438-c732-47e3-8af0-2e15bf018326)
+
+## Changing animations
+To change a note animation, select the note by clicking on it. Then, click on the `Animations` tab in the UI box in the top right. There should be a drop down with three options, `scroll`, `hold,` and `holdend`.
+> ![image](https://github.com/user-attachments/assets/bf18d9c9-7d00-44fd-97fb-3923a4acd55d)
+
+To change the animation, simply change the value in the `Animation on .XML / .TXT file` to what you need, and then click `Add/Update`.
+> ![ezgif-62898ca8030e76](https://github.com/user-attachments/assets/5ccd526d-7b89-44f8-a769-1d49fd6e902a)
+
+## Handling extra keys
+For new keys, head over to the `Textures & Settings` tab, and click the `+` sign on the key count stepper. If you want to remove a key, just click the `-` sign on the key count stepper.
+> ![image](https://github.com/user-attachments/assets/af5a6669-ac7c-4cb0-8a83-a6dc4f5cca8a)
+
+This should make a new key in the visible lane. Follow the instructions in the `Changing Animations` tab to change it's animations.
+> ![image](https://github.com/user-attachments/assets/d5a4f8af-cca4-445e-bc83-0f1ee41c868b)
