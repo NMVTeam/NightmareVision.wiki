@@ -65,9 +65,40 @@ For your quant skin to load in game, make sure your skin has the prefix `QUANT` 
 Make sure `IS quants` check box is checked in the `Textures & Settings` tab.
 > ![image](https://github.com/user-attachments/assets/83a21ff6-c740-4c79-b7f6-f8418886191e)
 
-
-
 # Pixel Settings
+Head over to the `Pixel Settings` tab in the UI box in the top right. You will see a variety of options.
+> ![image](https://github.com/user-attachments/assets/fe52ba6b-0d61-4325-87b1-e0e38e41663e)
+ 
+Below will be some explanations of what each option does, and how it affects your note skin. 
+
+## Pixel Notes
+This checkbox controls whether or not your notes are based off of a pixel sprite sheet instead of a sheet with a `.XML` file. 
+
+For your changes to load, hit the `Reload Textures` button in the `Textures & Settings` tab. 
+
+## Pixel Sustain Texture Suffix
+Pixel notes have two separate images they load; one with the receptors and notes, and another with the sustains / sustain ends. For your sustains to properly load, they **must** have the same file name as the notes image but with a suffix at the end. This text field controls what that suffix will be.
+> ![image](https://github.com/user-attachments/assets/2029885f-1184-47bd-93b3-2e5abdcec492)
+> ![image](https://github.com/user-attachments/assets/7303b371-ba76-4463-bdde-ab7e6e7bc561)
+
+## Width / Height division factor
+When pixel notes are added, their animations are added based on how the image can be divided. You will want your `width division factor` to be the amount of keys that line up on the image horizontally, and you will want your `height division factor` to be the amount of frames that go down.
+> ![image](https://github.com/user-attachments/assets/cda695ca-5d04-4858-af3b-abc0395c6ce4)
+
+> ![image](https://github.com/user-attachments/assets/fc24886a-6105-4d51-87dc-4a07c2151053)
+
+For your changes to load, hit the `Reload Textures` button in the `Textures & Settings` tab. 
+
+## Anti-Aliasing
+This controls whether your notes have Anti-Aliasing or not.
+
+For your changes to load, hit the `Reload Textures` button in the `Textures & Settings` tab. 
+
+#### Enabled
+> ![image](https://github.com/user-attachments/assets/6490a0a2-1840-484e-94e3-cab53a7b2619)
+#### Disabled
+> ![image](https://github.com/user-attachments/assets/c546c779-ab39-44c1-8ec0-815cda8400e0)
+
 
 # Strums
 
