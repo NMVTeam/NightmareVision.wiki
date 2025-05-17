@@ -86,6 +86,7 @@ Stages require two files; **the data file and the script file**.
 
 Stage files are formatted in two separate ways, but both work the same.
 
+***
 #### Option one
 Create a folder named after your stage. Within that folder, create your data and script files. Name them as such:
 * `data.json`
@@ -93,7 +94,7 @@ Create a folder named after your stage. Within that folder, create your data and
 
 ![image](https://github.com/user-attachments/assets/a32bc528-812b-42e1-8289-61227bae6442)
 
-
+***
 #### Option two
 Within your stage folder, create your data and script files. Name both of them after your stage.
 
