@@ -4,3 +4,5 @@ This is the home page for everything Nightmare Vision! Here you will find links 
 
 * [Basic Modding](https://github.com/DuskieWhy/NightmareVision/wiki/Basic-Modding)
 * [Note Skins](https://github.com/DuskieWhy/NightmareVision/wiki/Note-Skins)
+
+![NMV](https://github.com/user-attachments/assets/9116eabd-ed6f-4dd0-b7af-f0c6e5e4e094)
