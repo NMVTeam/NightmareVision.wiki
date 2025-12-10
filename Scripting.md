@@ -3,7 +3,7 @@ The main way to code your mods in Nightmare Vision is via Haxe scripts. Supporte
 <br>There are a variety of script types in NightmareVision, ranging from note types to states. 
 <br><br>Specific information on script types can be found on their respective pages.
 
-## Basic global functions
+# Global Functions
 These functions are typically run across all types of scripts. Below will be a list of basic functions run by most, if not all script types.
 ***
 | Name | When / Where function is ran | Fields? |
