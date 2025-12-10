@@ -2,7 +2,7 @@
 
 This is the home page for everything Nightmare Vision! Here you will find links to multiple different pages that explain most of the functions and features of the engine. 
 
-# NOTE - ALL INFORMATION IN THIS WIKI IS BASED OFF OF THE CODE IN THE `data` BRANCH. THE `main` BRANCH IS HEAVILY OUTDATED.
+# NOTE - ALL INFORMATION IN THIS WIKI IS BASED OFF OF THE CODE IN THE `dev` BRANCH. THE `main` BRANCH IS HEAVILY OUTDATED.
 
 * [Basic Set-up](https://github.com/DuskieWhy/NightmareVision/wiki/Basic-Set%E2%80%90up)
 
