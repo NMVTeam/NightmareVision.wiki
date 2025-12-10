@@ -48,22 +48,14 @@ When adding another key, it will copy your first key's animation to prevent a cr
 Adding to the lane counter displays another lane, and its texture relies on the Opponent texture (if the player and opponent textures are different).
 > ![ezgif-86eabdb655d3c2](https://github.com/user-attachments/assets/d2649d73-6d1d-481f-8afc-76a0a61a6b92)
 
-# Quant Settings
-## Assets
-For your quant skin to be properly colored in game, make sure your note assets are colored to match RGB 255, 0, 0.
-> ![image](https://github.com/user-attachments/assets/eb7bb759-852d-46f6-801d-b1bf74c6b80a)
+# In-Engine Coloring
+NMV has support for in-engine note coloring. In order for this to work, your note skin's sprite sheet must be properly formatted. 
+<br><img width="162" height="153" alt="note" src="https://github.com/user-attachments/assets/6d9772cf-a336-4414-984a-c62a188f4d0d" />
 
+As seen above, the notes interior color must be (255,0,0) red, inner stroke being (0,255,0) green, and outer stroke being (0,0,255) blue.
 
-## Enabling a Quant Skin Variant
-To enable a quant skin variant, go to the `Textures & Settings` tab and enable `HAS quants`.
-> ![image](https://github.com/user-attachments/assets/d0f24c29-d113-4e90-9cdb-4c283b242f82)
-
-## Quant skin variant
-For your quant skin to load in game, make sure your skin has the prefix `QUANT` before the file name.
-> ![image](https://github.com/user-attachments/assets/7c107945-ba6b-4e57-a8e1-b7c6ca9217fa)
-
-Make sure `IS quants` check box is checked in the `Textures & Settings` tab.
-> ![image](https://github.com/user-attachments/assets/83a21ff6-c740-4c79-b7f6-f8418886191e)
+To disable this in-engine coloring, simply turn off the checkbox. 
+<br><img width="105" height="70" alt="image" src="https://github.com/user-attachments/assets/f5a40f5e-e223-4d90-9366-9918df300c7d" />
 
 # Pixel Settings
 Head over to the `Pixel Settings` tab in the UI box in the top right. You will see a variety of options.
