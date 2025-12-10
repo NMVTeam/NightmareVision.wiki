@@ -1,20 +1,55 @@
 # Basics
 The main way to code your mods in Nightmare Vision is via Haxe scripts. Supported file endings are `.hx`, `.hxs`, and `.hscript`. 
 <br>There are a variety of script types in NightmareVision, ranging from note types to states. 
-<br><br>Specific information on script types can be found on their respective pages.
+<br><br>Scripts are most often located in the `scripts` folder, but can also be in `noteskins`, `events`, `stages`, and more. 
+<br>Specific information on script types can be found on their respective pages.
+
+# Returning in Scripts
+Often times in scripts, there are specific functions you can override.
+<br>To do so, you simply have to return the value `Function_Stop`. 
+<br><br>Any and all functions that are able to be overwritten with `return Function_Stop;` will be listed. 
 
 # Global Functions
 These functions are typically run across all types of scripts. Below will be a list of basic functions run by most, if not all script types.
 ***
-| Name | When / Where function is ran | Fields? |
-| :-: | :-: | :-- |
-| `onLoad` | Function is run immediately upon the script being loaded. | No fields provided. |
-| `onCreatePost` | Function is run after `super.create();`is called in the script's respective state. | No fields provided. |
+| <br>Name<br> <br> | When the function is ran | Fields? |
+| :-: | :-: | :-: |
+| `onLoad` | Function is run immediately upon the script being loaded. |  |
+| `onCreatePost` | Function is run after `super.create();`is called in the script's respective state. |  |
 | `onUpdate(elapsed:Float)` | Function is run every time the function `update` is called. | `elapsed:Float` is the amount of time (in seconds) that has passed since the last `update` call. |
 | `onUpdatePost(elapsed:Float)` | Function is run every time the function `update` is called, specifically after `super.update(elapsed);` is called. | `elapsed:Float` is the amount of time (in seconds) that has passed since the last `update` call. |
-| `onDestroy()` | Function is run upon destruction of a state. | No fields provided. |
-| `onOpenSubState()` | Function is run whenever the function `openSubState` is run. | No fields provided. |
-| `onCloseSubState()` | Function is run whenever the function `close()` is run in a SubState. | No fields provided. |
-| `onStepHit()` | Function is run every time a step passes. Only runs if proper song setup is done with `funkin.backend.Conductor`. | No fields provided. |
-| `onBeatHit()` | Function is run every time a beat passes. Only run if proper song setup is done with `funkin.backend.Conductor`. | No fields provided. |
-| `onSectionHit()` | Function is run every time a section passes. Only run if proper song setup is done with `funkin.backend.Conductor` | No fields provided. |
+| `onDestroy()` | Function is run upon destruction of a state. |  |
+| `onOpenSubState()` | Function is run whenever the function `openSubState` is run. | |
+| `onCloseSubState()` | Function is run whenever the function `close()` is run in a SubState. |  |
+| `onStepHit()` | Function is run every time a step passes. Only runs if proper song setup is done with `funkin.backend.Conductor`. |  |
+| `onBeatHit()` | Function is run every time a beat passes. Only run if proper song setup is done with `funkin.backend.Conductor`. |  |
+| `onSectionHit()` | Function is run every time a section passes. Only run if proper song setup is done with `funkin.backend.Conductor` |  |
+
+# PlayState Functions
+There are a variety of functions that are run in `PlayState`, correlating to specific `PlayState` functionality.
+<br>Below are sectioned tables with each script function run throughout `PlayState`.
+
+## Create functions
+| <br>Name<br><br> | When the function is run | Fields | Return Value |
+| :-: | :-: | :-: | :-: |
+| `onAddSpriteGroups()` | Function is run right before the `stage` is added, and the character groups are added to the stage.<br>Best used for layering issues. | | If `Function_Stop` is returned, none of the afformentioned variables will be added to the state. |
+| `preReceptorGeneration(strum, lane)` | Run every time a `PlayField` (also known as a Strumline) is created. | The field `strum` is the `PlayField` object created when this function is run.<br><br>The field `lane` is the Integer ID value of the lane.<br>0 is the player line, 1 is the opponent line, and so on. | |
+| `preModifierGeneration` | Function is run before the Modchart system's modifiers are registered. | | | 
+| `postModifierGeneration` | Function is run after the Modchart system's modifiers are registered. | | | 
+
+## Song-related Functions
+| <br>Name<br><br> | When the function is run | Fields | Return Value |
+| :-: | :-: | :-: | :-: |
+| `onStartCountdown()` | Function is run whenever the pre-song Countdown begins. If the countdown is skipped, it will run immediately as the song starts. | | If `Function_Stop` is returned, the function will not run and the song will not start. |
+| `onCountdownTick(tick)` | Function is run on each count of the countdown. Run four times sequentially on-beat with the song. | The field `tick` correlates to the current countdown's tick, starting at 0 and ending at 3. | 
+| `onSongStart()` | Function is run when the song begins. | | | 
+| `onSongEnd()` | Function is run when the song completes. | | If `Function_Stop` is returned, `PlayState`'s end-song functions will not run. |
+| `onPause()` | Function is run when the player pauses the song. | | If `Function_Stop` is returned, the pause menu will not open. |
+| `onResume()` | Function is run when the player resumes the song after pausing. | | |
+| `onGameOver()` | Function is run when the player runs out of health and dies. | | If `Function_Stop` is returned, `PlayState`s game-over functions will not run. |
+| `onMoveCamera(focus)` | Function is run whenever the in-game camera moves to focus on another character. | The field `focus` is a string value that correlates to the currently-focused character. `"boyfriend"` is boyfriend, `"dad"` is dad, and `"gf"` is gf. | |
+| `onUpdateScore(miss)` | Function is run whenever the score values are updated on the HUD object `scoreTxt`. | The field `miss` is a Boolean value that says if the recently-hit note was hit with a high enough accuracy or not. | If `Function_Stop` is returned, the HUD object `scoreTxt` will not have its text values updated. |
+| `onPopUpScore(note, rating)` | Function is run when the HUD rating & combo number graphics appear on screen. | The field `note` is the `Note` object that was hit to cause the score to appear.<br><br> The field `rating` is the `Rating` value corresponding to the recently-hit note. | |
+| `onPopUpScorePost(note, rating)` | Function is run after the HUD rating & combo number graphics appear on screen. | The field `note` is the `Note` object that was hit to cause the score to appear.<br><br> The field `rating` is the `Rating` value corresponding to the recently-hit note. | |
+
+
