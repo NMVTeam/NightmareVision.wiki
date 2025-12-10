@@ -56,6 +56,16 @@ There are a variety of functions that are run in `PlayState`, correlating to spe
 | `onPopUpScorePost(note, rating)` | Function is run after the HUD rating & combo number graphics appear on screen. | The field `note` is the `Note` object that was hit to cause the score to appear.<br><br> The field `rating` is the `Rating` value corresponding to the recently-hit note. | |
 
 ***
+## Key functions
+The functions listed are what functions are run on every `PlayState` script, not note type scripts. Please refer to the note type script section of the wiki for more information on event scripts. 
+
+| <br>Name<br><br> | When the function is run | Fields | Return Value |
+| :-: | :-: | :-: | :-: |
+| `onGhostTap(key)` | Function is run when the player presses a `StrumNote` without any notes being hit. | The field `key` is the `FlxKey` value corresponding to the key just pressed. | |
+| `onKeyPress(key)` | Function is run when the player presses a key. | The field `key` is the `FlxKey` value corresponding to the key just pressed. | |
+| `onKeyRelease(key)`| Function is run when the player releases a previously pressed key. | The field `key` is the `FlxKey` value corresponding to the key just pressed. | |
+
+***
 ## Event functions
 The functions listed are what functions are run on every `PlayState` script, not event scripts. Please refer to the event script section of the wiki for more information on event scripts. 
 
@@ -65,16 +75,6 @@ The functions listed are what functions are run on every `PlayState` script, not
 | `onEventPush(event)` | Function is run when the event-note is registered when the chart is read. Typically used for creating / loading assets. | The field `event` is the `EventNote` object that is created upon read. Values are readable by calling `event.name`, `event.value1`, `event.value2`. | |
 | `onFirstPush(event)` | Function is run upon the first read of a specific event. For example, if `Change Character` is run 3 times in your song, it will only run for the first time the event is pushed. | The field `event` is the `EventNote` object that is created upon read. Values are readable by calling `event.name`, `event.value1`, `event.value2`. | |
 | `onEvent(name, value1, value2)` | Function is run every time a charted event occurs. | The field `name` is the targeted event's name.<br><br>The field `value1` is the targeted event's first value.<br><br>The field `value2` is the targeted event's second value. | |
-
-***
-## Key functions
-The functions listed are what functions are run on every `PlayState` script, not note type scripts. Please refer to the note type script section of the wiki for more information on event scripts. 
-
-| <br>Name<br><br> | When the function is run | Fields | Return Value |
-| :-: | :-: | :-: | :-: |
-| `onGhostTap(key)` | Function is run when the player presses a `StrumNote` without any notes being hit. | The field `key` is the `FlxKey` value corresponding to the key just pressed. | |
-| `onKeyPress(key)` | Function is run when the player presses a key. | The field `key` is the `FlxKey` value corresponding to the key just pressed. | |
-| `onKeyRelease(key)`| Function is run when the player releases a previously pressed key. | The field `key` is the `FlxKey` value corresponding to the key just pressed. | |
 
 ***
 ## Note functions
