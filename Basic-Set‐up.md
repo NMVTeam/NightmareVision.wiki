@@ -76,6 +76,7 @@ flowchart LR
     YOUR_MOD --> F[shaders] ==> shader.frag@{shape: card}
     YOUR_MOD --> SONGS_DIR[songs]
     YOUR_MOD --> sounds ==> sound.ogg@{shape: card}
+    YOUR_MOD --> fonts ==> font.ttf@{shape: card}
 
     SCRIPTS_DIR --> SCRIPT_STATES_DIR[states] ==> State.hx@{shape: card}
 
