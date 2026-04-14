@@ -55,6 +55,58 @@ As an example, here is FNF D-Side's `meta.json` file in case you may be confused
 
 File organization is an essential part of modding in NMV, and there are a few options. Below is a table listing each folder usable in a mod folder, and their function.
 
+```mermaid
+flowchart LR
+    CONTENT_DIR[content] --> CORE_META[meta.json]@{shape: card}
+    CONTENT_DIR --> DATA_DIR[data]
+    CONTENT_DIR --> IMAGES[images]
+
+
+    IMAGES --> CHAR_IMAGE[characters] --> sheet/atlas-here@{shape: card}
+    IMAGES --> UI --> ICONS[icons] --> icons-here@{shape: card}
+    IMAGES --> images-here@{shape: card}
+
+    CONTENT_DIR --> D[music] --> music.ogg@{shape: card}
+    CONTENT_DIR --> SCRIPTS_DIR[scripts] --> SCRIPT_DIR_SCRIPT[script.hx]@{shape: card}
+    CONTENT_DIR --> F[shaders] --> shader.frag@{shape: card}
+    CONTENT_DIR --> SONGS_DIR[songs]
+    CONTENT_DIR --> sounds --> sound.ogg@{shape: card}
+
+    SCRIPTS_DIR --> SCRIPT_STATES_DIR[states] --> State.hx@{shape: card}
+
+    DATA_DIR --> freeplay.json@{shape: card}
+    DATA_DIR --> characters --> char.json@{shape: card}
+    DATA_DIR --> EVENTS_DIR[events] 
+    DATA_DIR --> noteskins --> noteskin.json@{shape: card}
+    DATA_DIR --> NOTETYPES_DIR[notetypes]
+    DATA_DIR --> DATA_STAGE_DIR[stages]
+    DATA_DIR --> weeks --> week.json@{shape: card}
+
+    DATA_STAGE_DIR --> SONG_STAGE_DIR[stage] --> data.json@{shape: card}
+    SONG_STAGE_DIR --> script.hx@{shape: card}
+
+
+    EVENTS_DIR --> event.txt@{shape: card}
+    EVENTS_DIR --> event.hx@{shape: card}
+
+    NOTETYPES_DIR --> note.txt@{shape: card}
+    NOTETYPES_DIR --> note.hx@{shape: card}
+
+
+    SONGS_DIR --> SONG[song] --> meta.json@{shape: card}
+
+    SONG --> AUDIO[audio]
+    SONG --> CHARTS[charts]
+
+    AUDIO --> Inst.ogg@{shape: card}
+    AUDIO --> Voices.ogg@{shape: card}
+
+    CHARTS --> hard.json@{shape: card}
+    CHARTS --> events.json@{shape: card}
+```
+
+
+
 | Name | Purpose |
 | :-: | :- |
 | `data` | Folder containing a majority of your mod's data files (.txt, .json, etc.). <br> Optionally, you can put some folders within `data` to organize your mod further.<br><br> Folders that you can contain inside or outside of `data` include:<br>- `characters`<br>- `events`<br>- `notetypes`<br>- `noteskins`<br> - `stages`<br>- `stages`<br>- `weeks` |
