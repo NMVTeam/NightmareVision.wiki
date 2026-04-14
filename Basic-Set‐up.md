@@ -57,52 +57,57 @@ File organization is an essential part of modding in NMV, and there are a few op
 
 ```mermaid
 flowchart LR
-    CONTENT_DIR[content] --> CORE_META[meta.json]@{shape: card}
-    CONTENT_DIR --> DATA_DIR[data]
-    CONTENT_DIR --> IMAGES[images]
+
+    CONTENT_DIR[(content)] --> YOUR_MOD
+    YOUR_MOD --> DATA_DIR[data]
+    YOUR_MOD --> IMAGES[images]
+    
+    YOUR_MOD{your mod} ==> CORE_META[meta.json]@{shape: card}
 
 
-    IMAGES --> CHAR_IMAGE[characters] --> sheet/atlas-here@{shape: card}
-    IMAGES --> UI --> ICONS[icons] --> icons-here@{shape: card}
+
+
+    IMAGES --> CHAR_IMAGE[characters] ==> sheet/atlas-here@{shape: card}
+    IMAGES --> UI --> ICONS[icons] ==> icon.png@{shape: card}
     IMAGES --> images-here@{shape: card}
 
-    CONTENT_DIR --> D[music] --> music.ogg@{shape: card}
-    CONTENT_DIR --> SCRIPTS_DIR[scripts] --> SCRIPT_DIR_SCRIPT[script.hx]@{shape: card}
-    CONTENT_DIR --> F[shaders] --> shader.frag@{shape: card}
-    CONTENT_DIR --> SONGS_DIR[songs]
-    CONTENT_DIR --> sounds --> sound.ogg@{shape: card}
+    YOUR_MOD --> D[music] ==> music.ogg@{shape: card}
+    YOUR_MOD --> SCRIPTS_DIR[scripts] ==> SCRIPT_DIR_SCRIPT[script.hx]@{shape: card}
+    YOUR_MOD --> F[shaders] ==> shader.frag@{shape: card}
+    YOUR_MOD --> SONGS_DIR[songs]
+    YOUR_MOD --> sounds ==> sound.ogg@{shape: card}
 
-    SCRIPTS_DIR --> SCRIPT_STATES_DIR[states] --> State.hx@{shape: card}
+    SCRIPTS_DIR --> SCRIPT_STATES_DIR[states] ==> State.hx@{shape: card}
 
-    DATA_DIR --> freeplay.json@{shape: card}
-    DATA_DIR --> characters --> char.json@{shape: card}
+    DATA_DIR ==> freeplay.json@{shape: card}
+    DATA_DIR --> characters ==> char.json@{shape: card}
     DATA_DIR --> EVENTS_DIR[events] 
-    DATA_DIR --> noteskins --> noteskin.json@{shape: card}
+    DATA_DIR --> noteskins ==> noteskin.json@{shape: card}
     DATA_DIR --> NOTETYPES_DIR[notetypes]
     DATA_DIR --> DATA_STAGE_DIR[stages]
-    DATA_DIR --> weeks --> week.json@{shape: card}
+    DATA_DIR --> weeks ==> week.json@{shape: card}
 
-    DATA_STAGE_DIR --> SONG_STAGE_DIR[stage] --> data.json@{shape: card}
-    SONG_STAGE_DIR --> script.hx@{shape: card}
-
-
-    EVENTS_DIR --> event.txt@{shape: card}
-    EVENTS_DIR --> event.hx@{shape: card}
-
-    NOTETYPES_DIR --> note.txt@{shape: card}
-    NOTETYPES_DIR --> note.hx@{shape: card}
+    DATA_STAGE_DIR --> SONG_STAGE_DIR[stage] ==> data.json@{shape: card}
+    SONG_STAGE_DIR ==> script.hx@{shape: card}
 
 
-    SONGS_DIR --> SONG[song] --> meta.json@{shape: card}
+    EVENTS_DIR ==> event.txt@{shape: card}
+    EVENTS_DIR ==> event.hx@{shape: card}
+
+    NOTETYPES_DIR ==> note.txt@{shape: card}
+    NOTETYPES_DIR ==> note.hx@{shape: card}
+
+
+    SONGS_DIR --> SONG[song] ==> meta.json@{shape: card}
 
     SONG --> AUDIO[audio]
     SONG --> CHARTS[charts]
 
-    AUDIO --> Inst.ogg@{shape: card}
-    AUDIO --> Voices.ogg@{shape: card}
+    AUDIO ==> Inst.ogg@{shape: card}
+    AUDIO ==> Voices.ogg@{shape: card}
 
-    CHARTS --> hard.json@{shape: card}
-    CHARTS --> events.json@{shape: card}
+    CHARTS ==> hard.json@{shape: card}
+    CHARTS ==> events.json@{shape: card}
 ```
 
 
