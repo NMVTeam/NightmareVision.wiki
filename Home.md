@@ -6,5 +6,6 @@ This is the home page for everything Nightmare Vision! Here you will find links 
 
 * [Basic Set-up](https://github.com/DuskieWhy/NightmareVision/wiki/Basic-Set%E2%80%90up)
 * [Scripting](https://github.com/NMVTeam/NightmareVision/wiki/Scripting)
+* [Custom States & Substates](https://github.com/NMVTeam/NightmareVision/wiki/Custom-States-&-Substates)
 
 ![NMV](https://github.com/user-attachments/assets/9116eabd-ed6f-4dd0-b7af-f0c6e5e4e094)
