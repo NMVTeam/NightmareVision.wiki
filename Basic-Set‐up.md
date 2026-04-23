@@ -7,8 +7,6 @@ In the `content` folder, create a new folder and name it after your mod.
 In that content folder, you can create a .json file titled `meta`, which handles some specific information regarding your mod. 
 More information about `meta.json` files can be viewed below on this page. 
 
-
-
 # Creating your `meta.json` file
 
 Listed below are each of the variables definable in the `meta.json` file and their function in the engine. 
@@ -16,12 +14,17 @@ Listed below are each of the variables definable in the `meta.json` file and the
 | Name        | Type | Function |
 | :- |:--:| :-|
 | **name** | `String` | String value that is referred to in the in-game mod manager. |
+| **description** | `String` | String value that describes your mod in the in-game mod manager. |
 | **global** | `Bool` | Boolean value that determines if your mod should run globally.<br>If enabled, you can access files from your mod while another mod is being prioritized. |
 | **discordClientID** | `String` | String value that changes the currently used Discord Client. Must be a valid Discord Client ID.<br>For example, inputting the value `"960620410095956018"` would make the engine's Discord Client change to FNF D-Side's client. |
 | **windowTitle** | `String` | String value that changes the game window's title. |
 | **iconFile** | `String` | String value of the `.png` file location of your mod's icon.<br>If this field is filled out, it will change the game icon upon setting to the top mod.<br>Icon is also used in the Mods menu.<br><br>Image **MUST** be contained in your mods `images` folder or it will not load properly. |
 | **defaultTransition** | `String` | String value that determines your mod's default transition. If you want a scripted transition to be used, simply input the script name. <br><br>There are a few fallback values you can use. Inputting `base` or  `swipe` will make your transition rely on the engine's default transition, which is a black gradient swiping over the screen. <br>Inputting `fade` will make your transition fade to and from black.<br><br>Example, D-Side's default transition is `scripts/transitions/SimpleSticker`. In order to make it the default, the input for `defaultTransition` was simply `SimpleSticker`. |
 | **defaultFont** | `String` | String value that determines your mod's default font. <br>Across FNF, the font `vcr.tff` is used very frequently, which is what we refer to as our default font. <br><br>When setting your default font, **be sure to include your file extension**. Simply inputting your font's file name will not work, you have to include the `.ttf` or `.otf` or it will not work. |
+| **uiPrefix** | `String` | Folder prefix for your UI images that are loaded automatically via engine, more specifically, this is the location where the health /  time bar assets are located.<br><br>So, if you have a custom health/time bar asset within `images/UI/game/HUD/` and want the game to read from there, simply input your uiPrefix as `images/UI/game/HUD/`.|
+| **countdownPrefix** | `String` | Folder prefix for your countdown images that are loaded automatically via engine.<br><br>So for example, if you have custom countdown assets within `images/UI/game/HUD/countdown/` and want the game to read from there, simply input your countdownPrefix as `images/UI/game/HUD/countdown/`.| 
+| `ratingsPrefix` | `String` | Folder prefix for your ratings images that are loaded automatically via engine.<br><br>So for example, if you have custom rating assets within `images/UI/game/HUD/ratings/` and want the game to read from there, simply input your ratingsPrefix as `images/UI/game/HUD/ratings/`. |
+| `comboPrefix` | `String` | Folder prefix for your combo images that are loaded automatically via engine.<br><br>So for example, if you have custom combo assets within `images/UI/game/HUD/combo/` and want the game to read from there, simply input your comboPrefix as `images/UI/game/HUD/combo/`. |
 | **stateRedirects** | `typedef` | Field that determines what soft-coded state some hard-coded states may redirect to. Valid fields include: <br>- `TitleState`<br>- `MainMenuState`<br>- `StoryMenuState`<br>- `FreeplayState`<br>- `CreditsState`<br>- `OptionsState` <br><br> Make sure your value for each redirected state exists in your `scripts/states` folder, or else a crash may occur. |
 
 
@@ -29,15 +32,15 @@ Listed below are each of the variables definable in the `meta.json` file and the
 ***
 As an example, here is FNF D-Side's `meta.json` file in case you may be confused on the formatting. 
 
-
 ```json
 {
     "name": "Friday Night Funkin: D-Sides (REDUX)",
+    "description": "The iconic remix mod of the newgrounds-born rhythm game, Friday Night Funkin'! With a nearly identical premise as the original game, face off against a variety of opponents with a creative spin, alongside creative interpretation of many fanworks!",
     "global": false,
 
     "discordClientID": "960620410095956018",
     "windowTitle": "Friday Night Funkin: D-Sides",
-    "iconFile": "UI/icons/64",
+    "iconFile": "UI/window/icons/64",
     "defaultTransition": "SimpleSticker",
     
     "stateRedirects": {
@@ -47,9 +50,66 @@ As an example, here is FNF D-Side's `meta.json` file in case you may be confused
         "FreeplayState": "FreeplayState",
         "CreditsState": "Credits",
         "OptionsState": "Options"
-    }
+    },
+    
+
+    "uiPrefix": "UI/game/HUD/",
+    "countdownPrefix": "UI/game/HUD/countdown/",
+    "ratingsPrefix": "UI/game/HUD/ratings/",
+    "comboPrefix": "UI/game/HUD/combo/"
 }
 ```
+***
+# Creating your `freeplay.json` file
+The `freeplay.json` file is used if your mod utilizes the built in Freeplay state, instead of a custom one. This file handles what songs are added to freeplay in a specific order and can even group them by tab.
+<br> The `freeplay.json` file is located within the `data` folder of your mod.
+<br><br> It is worth noting that the `freeplay.json` file is **completely optional** and **not required** for your songs to appear in freeplay.
+<br> If you have any existing week jsons within your `weeks` folder and no defined `freeplay.json`, the engine will read your weeks folder for freeplay data instead. It is recommended that you set up your freeplay list via the freeplay data file, but worth nothing it is  not required.
+
+***
+Listed below are each of the variables definable in the `freeplay.json` file and their function within Freeplay.
+
+| Name        | Type | Function |
+| :- |:--:| :-|
+| **tabs**| `Array` | This is the list containing each  tab's data.<br>Wrap your full `freeplay.json` within tabs.<br>If an example is needed, please see below this table. |
+| **title** | `String` | Displayed title for your freeplay tab.<br><br><img width="296" height="81" alt="image" src="https://github.com/user-attachments/assets/9021492b-4475-44e7-9044-8751a6894348" /> |
+| **fromWeeks** | `Array<String>` | List of week jsons to apply to freeplay.<br> Formatted as `"week1",  "week2"`.<br><br>Simply input the name of the week json as a string element, so if you have `testweek.json` and `poopweek.json` and want both to be in freeplay, simply put:<br>`"fromWeeks": ["testweek", "poopweek"]`|
+| **songs** | `Array<String>` | List of songs to apply to freeplay.<br>Formatted as `"song1", "song2"`.<br><br>Simply input the song's folder name as a string element to be added, so if you have the song folders of `test song` and `test song 2`,  simply put:<br>`"songs":  ["test song", "test song 2"]`|
+***
+As an example, below is the (at the time of writing this) current `freeplay.json` file in the [NMV-Base-Game](https://github.com/NMVTeam/base-game) content folder.
+<br>
+```json
+{
+    "tabs": [
+        {
+            "title": "Friday Night Funkin'",
+            "fromWeeks": ["tutorial", "week1", "week1-pico", "week2", "week3", "week4", "week5", "week6", "week7"]
+        },
+        {
+            "title": "Erect Mixes",
+            "songs": [
+                "Bopeebo-erect",
+                "Fresh-erect",
+                "Dadbattle-erect"
+            ]
+        },
+        {
+            "title": "Pico Mixes",
+            "songs": [
+                "Bopeebo (Pico Mix)",
+                "Fresh (Pico Mix)",
+                "DadBattle (Pico Mix)",
+                "Stress (Pico Mix)",
+                "Darnell",
+                "Lit-Up",
+                "2hot",
+                "Blazin"
+            ]
+        }   
+    ]
+}
+```
+
 ***
 # File Organization
 
