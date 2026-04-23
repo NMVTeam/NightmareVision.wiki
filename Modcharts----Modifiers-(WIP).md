@@ -6,9 +6,9 @@ All modifiers are handled via the class `ModManager`. They are usable in a scrip
 
 | Function | Arguments |
 | :- | :- |
-| `setValue(modName:String, val:Float, player:Int)` | The field `modName` is the mod you're changing the value of.<br><br>The field `val` is the value to set the mod to.<br><br>The field `player` defines which strumline gets this specific value applied.<br>0 - player, 1 - opponent, and so on.<br> Don't input this field, or input as -1, for the modifier to apply to both strumlines.|
-| `queueSet(step:Float, modName:String, target:Float, player:Int)` | The field `step` defines when a modifier value changes, corresponding to a song's `curStep` value. <br><br>The field `modName` is the mod you're changing the value of.<br><br>The field `val` is the value to set the mod to.<br><br>The field `player` defines which strumline gets this specific value applied.<br>0 - player, 1 - opponent, and so on.<br> Don't input this field, or input as -1, for the modifier to apply to both strumlines. |
-| `queueEase(step:Float, endStep:Float, modName:String, target:Float, style:String = 'linear', player:Int = -1, ?startVal:Float)` | This function eases a modifier's value to a specified value.<br><br>The field `step` defines when to start the eased modifier value change, corresponding to a song's `curStep` value.<br><br>The field `endStep` defines when to end the eased modifier value change, corresponding to a song's `curStep` value. <br><br>The field `modName` is the mod you're changing the value of.<br><br>The field `modName` is the mod you're changing the value of.<br><br>The field `val` is the value to set the mod to.<br><br>The field `style` is the type of easing to use. Any [`FlxEase`](https://api.haxeflixel.com/flixel/tweens/FlxEase.html) types work, simply input them as a string.<br>For example, inputting `"backOut"` will use the `FlxEase` type of `backOut`. <br><br>The field `player` defines which strumline gets this specific value applied.<br>0 - player, 1 - opponent, and so on.<br> Don't input this field, or input as -1, for the modifier to apply to both strumlines.
+| `setValue(modName:String, val:Float, player:Int)` | The field `modName` is the mod you're changing the value of.<br><br>The field `target` is the value to set the mod to.<br><br>The field `player` defines which strumline gets this specific value applied.<br>0 - player, 1 - opponent, and so on.<br> Don't input this field, or input as -1, for the modifier to apply to both strumlines.|
+| `queueSet(step:Float, modName:String, target:Float, player:Int)` | The field `step` defines when a modifier value changes, corresponding to a song's `curStep` value. <br><br>The field `modName` is the mod you're changing the value of.<br><br>The field `target` is the value to set the mod to.<br><br>The field `player` defines which strumline gets this specific value applied.<br>0 - player, 1 - opponent, and so on.<br> Don't input this field, or input as -1, for the modifier to apply to both strumlines. |
+| `queueEase(step:Float, endStep:Float, modName:String, target:Float, style:String = 'linear', player:Int = -1, ?startVal:Float)` | This function eases a modifier's value to a specified value.<br><br>The field `step` defines when to start the eased modifier value change, corresponding to a song's `curStep` value.<br><br>The field `endStep` defines when to end the eased modifier value change, corresponding to a song's `curStep` value. <br><br>The field `modName` is the mod you're changing the value of.<br><br>The field `target` is the value to set the mod to.<br><br>The field `style` is the type of easing to use. Any [`FlxEase`](https://api.haxeflixel.com/flixel/tweens/FlxEase.html) types work, simply input them as a string.<br>For example, inputting `"backOut"` will use the `FlxEase` type of `backOut`. <br><br>The field `player` defines which strumline gets this specific value applied.<br>0 - player, 1 - opponent, and so on.<br> Don't input this field, or input as -1, for the modifier to apply to both strumlines.
 
 # Modifiers
 Below are dropdowns containing information on existing modifiers with the modchart system. Each explains what the modifier does, provides a visual example, and does the same for all submods.
@@ -25,7 +25,6 @@ Below are dropdowns containing information on existing modifiers with the modcha
 </details>
 
 <details>
-
 <summary>AlphaModifier</summary>
 
 | Mod name & Description | Visual Example |
@@ -48,8 +47,12 @@ The following mods:
 
 | Mod name & Description | Visual Example |
 | :-: | :-: |
-| **_hidden_**<br><br>Raises the stealth value as the notes<br>approach the strumline, making them<br>invisible before hitting them.| <img width="800" height="450" alt="ezgif-1a1c5a64896a49d6" src="https://github.com/user-attachments/assets/314035a9-952d-471b-b4fc-87e06b850299" />|
-| **_sudden_**<br><br>Sets the stealth value of the notes to 1,<br>then lowers them as they approach the strumline,<br> making them _suddenly_ appear. |<img width="800" height="450" alt="ezgif-119adee4fb838765" src="https://github.com/user-attachments/assets/1541aeb5-ceac-4691-87a5-fbda1709a57f" />|
+| **_hidden_**<br><br>Raises the stealth value as the notes<br>approach the strumline, making them<br>invisible before hitting them.<br><br>You can use **_hiddenOffset_** to adjust<br>the point on the strumline where the modifier<br>activates.| <img width="800" height="450" alt="ezgif-1a1c5a64896a49d6" src="https://github.com/user-attachments/assets/314035a9-952d-471b-b4fc-87e06b850299" />|
+| **_sudden_**<br><br>Sets the stealth value of the notes to 1,<br>then lowers them as they approach the strumline,<br> making them _suddenly_ appear.<br><br>You can use **_suddenOffset_** to adjust<br>the point on the strumline where the modifier<br>activates. |<img width="800" height="450" alt="ezgif-119adee4fb838765" src="https://github.com/user-attachments/assets/1541aeb5-ceac-4691-87a5-fbda1709a57f" />|
 | **_blink_**<br><br>Stealth value fades in and out,<br>simulating a "blink" in and out of<br>visibility.| <img width="800" height="450" alt="ezgif-11826340d619bb1b" src="https://github.com/user-attachments/assets/1cc0001e-4297-40bf-aa34-2340e9c1e11e" />|
 
+</details>
+
+<details>
+<summary>BeatModifier</summary>
 </details>
