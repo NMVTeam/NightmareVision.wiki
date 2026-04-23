@@ -1,6 +1,3 @@
-# Note
-This wiki cannot and will not teach how haxeflixel works. Learning about things like imports and basic sytnax are up to you, and I heavily consider you read the [HaxeFlixel Documentation](https://haxeflixel.com/documentation/) before you create a github issue or ask questions if it is a user error, rather than an engine error.
-
 # Basics
 The main way to code your mods in Nightmare Vision is via Haxe scripts. Supported file endings are `.hx`, `.hxs`, and `.hscript`. 
 <br>There are a variety of script types in NightmareVision, ranging from note types to states. 
