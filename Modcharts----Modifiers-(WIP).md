@@ -73,5 +73,24 @@ For example, setting `confusion1` to 90 will make the down's graphics have a 90 
 | **_drunk_**<br><br>Moves the notes left and right on<br>a cosine wave.<br><br>You can use <br>**_drunkSpeed_**, **_drunkPeriod_**, and **_drunkOffset_**<br>to adjust the corresponding values.| <img width="800" height="450" alt="ezgif-1e2c4a9f2d4f6621" src="https://github.com/user-attachments/assets/38a4c6c3-aeae-403a-87e6-b99f8a3f3f93" /> |
 | **_tipsy_**<br><br>Moves the notes up and down on<br>a cosine wave.<br><br>You can use <br>**_tipsySpeed_** & **_tipsyOffset_**<br>to adjust the corresponding values. |<img width="800" height="450" alt="ezgif-1c5761a09f397733" src="https://github.com/user-attachments/assets/09a54a61-a5f6-4415-922e-d50a820b40f1" />|
 | **_tipZ_**<br><br>Moves the notes up and down on the Z axis<br>on a cosine wave.<br><br>You can use<br>**_tipZSpeed_** & **_tipZOffset_**<br>to adjust the corresponding values. |<img width="800" height="450" alt="ezgif-1c0b1d727608b7b3" src="https://github.com/user-attachments/assets/2011cd0c-301d-4d3c-9830-cefaf145dfbd" />|
+***
+</details>
 
+<details>
+<summary>SwapModifier</summary>
+
+| Mod name & Description | Visual Example |
+| :-: | :-: |
+| **_flip_**<br><br>Swaps all columns with the<br>opposite direction's column.| <img width="300" height="415" alt="image" src="https://github.com/user-attachments/assets/bb73e328-f6e2-48c7-b1f4-420296c83ec5" />|
+| **_invert_**<br><br>Swaps columns with the<br>column to the side of it.| <img width="300" height="415" alt="image" src="https://github.com/user-attachments/assets/b5866f26-eabd-41d8-97ab-c65cb886c175" /> |
+
+***
+</details>
+
+<details>
+<summary>InfinitePathModifier</summary>
+
+| Mod name & Description | Visual Example |
+| :-: | :-: |
+| **_infinite_**<br><br>Makes the notes follow a path resembling<br> an infinity sign. | <img width="800" height="450" alt="ezgif-13ec39d0c5bb1a5e" src="https://github.com/user-attachments/assets/aff8cad9-2bed-4cab-981d-08aef7a8cafa" />|
 </details>
