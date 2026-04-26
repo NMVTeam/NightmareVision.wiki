@@ -19,7 +19,7 @@ Nightmare Vision has a myriad of other differences & features that set it apart 
 * Uses base game's optimized libraries
 ## Features
 * Scriptable objects (including but not limited to)
-* * Characters, notes, note skins, stages, events, etc
+  * Characters, notes, note skins, stages, events, etc
 * Custom menus and HUDs via scripting
 * Robust and advanced modcharting system
 
