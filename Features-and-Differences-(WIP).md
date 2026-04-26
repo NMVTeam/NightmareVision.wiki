@@ -13,7 +13,6 @@ While Nightmare Vision is a fork of Psych Engine 0.5.2h, the codebase has been h
 Nightmare Vision has a myriad of other differences that set it apart from Psych Engine. Those being:
 * Improved input system
 * Optimized memory usage
-* Native Gamepad support
 * Improved texture atlas support via flixel-animate
 * Uses base game's optimized libraries
 ***
