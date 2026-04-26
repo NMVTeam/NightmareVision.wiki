@@ -9,15 +9,21 @@ While Nightmare Vision is a fork of Psych Engine 0.5.2h, the codebase has been h
 | Character Editor     |<img width=auto height=auto alt="char psych" src="https://github.com/user-attachments/assets/f9645c53-c1e0-4772-a985-45e144ed31d7" />|<img width=auto height=auto alt="NMV Character Editor (indev)" src="https://github.com/user-attachments/assets/6fe3b86a-5e31-4d00-b088-32d2c94f14e6" />|
 | Song Metadata Editor |      N/A     |<img width=auto height=auto alt="NMV Metadata Editor (indev)" src="https://github.com/user-attachments/assets/f417715b-c55f-42be-8f8a-50edb671fbcb" />|
 ***
-# Other Differences
-Nightmare Vision has a myriad of other differences that set it apart from Psych Engine. Those being:
+# Other Differences and Features
+Nightmare Vision has a myriad of other differences & features that set it apart from Psych Engine. To list a few:
+
+## Differences
 * Improved input system
 * Optimized memory usage
 * Improved texture atlas support via flixel-animate
 * Uses base game's optimized libraries
-***
-# New Features
-WIP 
+## Features
+* Scriptable objects (including but not limited to)
+* * Characters, notes, note skins, stages, events, etc
+* Custom menus and HUDs via scripting
+* Robust and advanced modcharting system
+
+still wiplol
 
 
 
