@@ -13,19 +13,83 @@ All modifiers are handled via the class `ModManager`. They are usable in a scrip
 # Modifiers
 Below are dropdowns containing information on existing modifiers with the modchart system. Each explains what the modifier does, provides a visual example, and does the same for all submods.
 
+## Positioning
+
 <details>
-<summary>AccelModifier</summary>
+<summary>Column / Field Swap</summary>
+
+| Mod name & Description | Visual Example |
+| :-: | :-: |
+| **_opponentSwap_**<br><br>Swaps the positions of the playfields<br>to the opposite playfield's respective side. | <img width=auto height="450" alt="ezgif-4b042b2b3abba358" src="https://github.com/user-attachments/assets/e453f9bf-5da8-40a0-9d81-48e438aa407d" /> |
+| **_flip_**<br><br>Swaps all columns with the<br>opposite direction's column.| <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/bb73e328-f6e2-48c7-b1f4-420296c83ec5" />|
+| **_invert_**<br><br>Swaps columns with the<br>column to the side of it.| <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/b5866f26-eabd-41d8-97ab-c65cb886c175" /> |
+
+***
+</details>
+
+<details>
+<summary>Basic Movement</summary>
+
+| Mod name & Description | Visual Example |
+| :-: | :-: |
+| **_drunk_**<br><br>Moves the notes left and right on<br>a cosine wave.<br><br>You can use <br>**_drunkSpeed_**, **_drunkPeriod_**, and **_drunkOffset_**<br>to adjust the corresponding values.| <img width=auto height=auto alt="ezgif-1e2c4a9f2d4f6621" src="https://github.com/user-attachments/assets/38a4c6c3-aeae-403a-87e6-b99f8a3f3f93" /> |
+| **_tipsy_**<br><br>Moves the notes up and down on<br>a cosine wave.<br><br>You can use <br>**_tipsySpeed_** & **_tipsyOffset_**<br>to adjust the corresponding values. |<img width=auto height=auto alt="ezgif-1c5761a09f397733" src="https://github.com/user-attachments/assets/09a54a61-a5f6-4415-922e-d50a820b40f1" />|
+| **_tipZ_**<br><br>Moves the notes up and down on the Z axis<br>on a cosine wave.<br><br>You can use<br>**_tipZSpeed_** & **_tipZOffset_**<br>to adjust the corresponding values. |<img width=auto height=auto alt="ezgif-1c0b1d727608b7b3" src="https://github.com/user-attachments/assets/2011cd0c-301d-4d3c-9830-cefaf145dfbd" />|
+| **_beat_**<br><br>Moves the fields left & right to<br>the beat of the song.|<img width=auto height=auto alt="ezgif-10af29e9f9c2a1ed" src="https://github.com/user-attachments/assets/f70f8232-a34d-42f5-8ecf-2e0c540f49b6" />|
+***
+</details>
+
+<details>
+<summary>Acceleration / Speed</summary>
 
 | Mod name & Description | Visual Example |
 | :-: | :-: |
 | **_boost_**<br><br>Slows the notes down before reaching the receptors,<br>then speeds them up as they approach closer. | <img width=auto height=auto alt="ezgif-1b604c9c55b89aad" src="https://github.com/user-attachments/assets/56803465-82f1-44cc-aac4-6d9775b66b7a" /> |
 | **_wave_**<br><br>Notes get faster and slower as they approach the<br>receptors, simulating a somewhat wave like effect.| <img width=auto height=auto alt="ezgif-1bb139f1f2976c59" src="https://github.com/user-attachments/assets/8f45ec3b-0ecd-4c9c-b827-e966fae64fee"/>|
 | **_brake_**<br><br>Notes accelerate very fast then<br>slow down as near the receptor.| <img width=auto height=auto alt="ezgif-1216ba9ed727ab1d" src="https://github.com/user-attachments/assets/9b404bc2-c0dd-4bc5-8ee7-d4037eb59ddc"/> |
+
+</details>
+
+## Rotation
+
+<details>
+<summary>Note / Receptor Rotation Modifiers</summary>
+
+| Mod name & Description | Visual Example |
+| :-: | :-: |
+| **_confusion_**<br><br>Rotates the receptor & note graphics<br>by inputted degree value.<br><br>Example is using 90. | <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/7dd365f6-cdbe-43e1-816b-1ca378d3ea4e" />|
+| **_noteAngle_**<br><br>Rotates the note graphics<br>by inputted degree value.<br><br>Example is using 90. | <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/d112dc87-f44d-4714-b70b-60cf9e90c48c" />|
+| **_receptorAngle_**<br><br>Rotates the receptor graphics<br>by inputted degree value.<br><br>Example is using 90. | <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/ec32c9d7-371b-407a-a426-33716e0772e4" />|
+
+
+> Mods above allow you to specify modifiers on specific IDs.<br>Use `note${ID}Angle`, `receptor${ID}Angle`, and `confusion${ID}` for such.<br>
+For example, setting `confusion1` to 90 will make the down's graphics have a 90 degree angle.
+
 ***
 </details>
 
 <details>
-<summary>AlphaModifier</summary>
+<summary>Playfield Rotation Modifiers</summary>
+
+| Mod name & Description | Visual Example |
+| :-: | :-: |
+| **_localrotateX_**<br><br>Rotates the playfield on the X axis<br>based on the origin (center)<br>of the respective playfield. | <img width=auto height=auto alt="ezgif-44703c25df479391" src="https://github.com/user-attachments/assets/b113607a-2ccc-4c02-b43d-1f535c2150b2" /> |
+| **_localrotateY_**<br><br>Rotates the playfield on the Y axis<br>based on the origin (center)<br>of the respective playfield. | <img width=auto height=auto alt="ezgif-4ecd6e38c7585daf" src="https://github.com/user-attachments/assets/97a0acb3-3800-4b25-8ebe-ecfee29aee13" />|
+| **_localrotateZ_**<br><br>Rotates the playfield on the Z axis<br>based on the origin (center)<br>of the respective playfield. | <img width=auto height=auto alt="ezgif-431699499189cf86" src="https://github.com/user-attachments/assets/58a5587a-0bb9-4b22-9e0e-dcc70738de67" /> |
+| **_centerrotateX_**<br><br>Rotates the playfield on the X axis<br>based on the center<br>of the screen (1280x720). | <img width=auto height=auto alt="ezgif-44703c25df479391" src="https://github.com/user-attachments/assets/b113607a-2ccc-4c02-b43d-1f535c2150b2" /> |
+| **_centerrotateY_**<br><br>Rotates the playfield on the Y axis<br>based on the center<br>of the screen (1280x720). | <img width=auto height=auto alt="ezgif-426a8e68947d310c" src="https://github.com/user-attachments/assets/7f9cbd08-72b0-4abc-bef1-0a07f282843c" /> |
+| **_centerrotateZ_**<br><br>Rotates the playfield on the Z axis<br>based on the center<br>of the screen (1280x720). | <img width=auto height=auto alt="ezgif-4138174de8610d21" src="https://github.com/user-attachments/assets/494c2cb2-ef8e-42c3-bbc2-ea0ab9951d68" /> |
+
+> Mods above take **radians** as an input instead of degrees.
+> <br>To translate your degrees to radians, import `flixel.math.FlxAngle` and multiply your degree by `FlxAngle.TO_RAD`
+> <br><br><br>Mods above allow you to specify modifiers on specific IDs.<br>Use `localrotate${ID}X` or `centerrotate${ID}X` for such.<br><br>
+For example, setting `centerrotate1X` to `(90 * FlxAngle.TO_RAD)` will rotate the down note by 90 degrees on the X axis..
+
+</details>
+
+## Visibility & Scale
+<details>
+<summary>Dropdown for the sake of organizing.. sorry...</summary>
 
 | Mod name & Description | Visual Example |
 | :-: | :-: |
@@ -37,60 +101,32 @@ Below are dropdowns containing information on existing modifiers with the modcha
 | **_blink_**<br><br>Stealth value fades in and out,<br>simulating a "blink" in and out of<br>visibility.| <img width=auto height=auto alt="ezgif-11826340d619bb1b" src="https://github.com/user-attachments/assets/1cc0001e-4297-40bf-aa34-2340e9c1e11e" />|
 
 > Mods above allow you to specify modifiers on specific IDs.<br>Simply append the note ID to the end of either `alpha`, `noteAlpha`, `dark`, `noteSplashAlpha` or `sustainSplashAlpha` for it to work properly.<br> Example, setting `noteAlpha2` to 1 will make the down arrow invisible.
-***
 </details>
 
+## Path Modifiers
 
 <details>
-<summary>BeatModifier</summary>
+<summary>Reverse ("Downscroll") Modifier</summary>
 
 | Mod name & Description | Visual Example |
 | :-: | :-: |
-| **_beat_**<br><br>Moves the fields left & right to<br>the beat of the song.|<img width=auto height=auto alt="ezgif-10af29e9f9c2a1ed" src="https://github.com/user-attachments/assets/f70f8232-a34d-42f5-8ecf-2e0c540f49b6" />|
-***
+| **_reverse_**<br><br>Reverses the playfield scroll.| <img width=auto height=auto alt="ezgif-3c3e39c8de7314fa" src="https://github.com/user-attachments/assets/035e9ea4-3ccb-40f9-bcfa-5b36499487bd" /><br><br>Mod above allow you to specify on a specific ID.<br>Simply append the note ID to the end for it to work properly.<br> Example, setting `reverse2` to 1 will make the up arrow invisible. |
+| **_cross_**<br><br>Reverses the scroll of every 2 receptors,<br>skipping the first. | <img width=auto height=auto alt="ezgif-318a22b360434085" src="https://github.com/user-attachments/assets/5c716129-ff45-486b-97f6-341cae6659d5" /> |
+| **_alternate_**<br><br>Reverses the scroll of every other receptor. | <img width=auto height=auto alt="ezgif-329b7ce5b1d29c0e" src="https://github.com/user-attachments/assets/7ae47734-e57f-43bc-bbad-dd86d0b5fa6c" /> |
+| **_centered_**<br><br>Centers the playfield on the Y axis. | <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/72e9a0e8-02cc-4cae-9b36-b99c2a015db9" /> |
+
+> Important to note that all reverse effects are inverted on downscroll.<br>Setting reverse to 1 on downscroll will make the field appear in upscroll, while having downscroll off will make the field appear in downscroll.
+> <br>ALL examples are recorded on upscroll.
+
 </details>
 
 <details>
-<summary>ConfusionModifier</summary>
+<summary>Fun Miscellaneous Path Modifiers</summary>
 
 | Mod name & Description | Visual Example |
 | :-: | :-: |
-| **_confusion_**<br><br>Rotates the receptor & note graphics<br>by inputted degree value.<br><br>Example is using 90. | <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/7dd365f6-cdbe-43e1-816b-1ca378d3ea4e" />|
-| **_noteAngle_**<br><br>Rotates the note graphics<br>by inputted degree value.<br><br>Example is using 90. | <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/d112dc87-f44d-4714-b70b-60cf9e90c48c" />|
-| **_receptorAngle_**<br><br>Rotates the receptor graphics<br>by inputted degree value.<br><br>Example is using 90. | <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/ec32c9d7-371b-407a-a426-33716e0772e4" />|
+| **_infinite_**<br><br>Makes the notes follow a path<br>resembling an infinity sign. | <img width=auto height=auto alt="ezgif-13ec39d0c5bb1a5e" src="https://github.com/user-attachments/assets/aff8cad9-2bed-4cab-981d-08aef7a8cafa" /> |
+| **_receptorScroll_**<br><br>Scrolls the playfield up & down<br>and leaves the notes static, creating a<br>sort of "inverse" of the note scrolling.<br><br>Heavily recommend you combine this with the<br>**_sudden_** modifier to limit the amount of notes<br>visible on screen at once.<br>(sudden is used in the example to the right) | <img width=auto height=auto alt="ezgif-32cb0adeaa7ebccc" src="https://github.com/user-attachments/assets/39e31b39-2c62-4e63-9a29-030baa984c4f" /> |
+| **_
 
-
-> Mods above allow you to specify modifiers on specific IDs.<br>Use `note${ID}Angle`, `receptor${ID}Angle`, and `confusion${ID}` for such.<br>
-For example, setting `confusion1` to 90 will make the down's graphics have a 90 degree angle.
-***
-</details>
-
-<details>
-<summary>DrunkModifier</summary>
-
-| Mod name & Description | Visual Example |
-| :-: | :-: |
-| **_drunk_**<br><br>Moves the notes left and right on<br>a cosine wave.<br><br>You can use <br>**_drunkSpeed_**, **_drunkPeriod_**, and **_drunkOffset_**<br>to adjust the corresponding values.| <img width=auto height=auto alt="ezgif-1e2c4a9f2d4f6621" src="https://github.com/user-attachments/assets/38a4c6c3-aeae-403a-87e6-b99f8a3f3f93" /> |
-| **_tipsy_**<br><br>Moves the notes up and down on<br>a cosine wave.<br><br>You can use <br>**_tipsySpeed_** & **_tipsyOffset_**<br>to adjust the corresponding values. |<img width=auto height=auto alt="ezgif-1c5761a09f397733" src="https://github.com/user-attachments/assets/09a54a61-a5f6-4415-922e-d50a820b40f1" />|
-| **_tipZ_**<br><br>Moves the notes up and down on the Z axis<br>on a cosine wave.<br><br>You can use<br>**_tipZSpeed_** & **_tipZOffset_**<br>to adjust the corresponding values. |<img width=auto height=auto alt="ezgif-1c0b1d727608b7b3" src="https://github.com/user-attachments/assets/2011cd0c-301d-4d3c-9830-cefaf145dfbd" />|
-***
-</details>
-
-<details>
-<summary>SwapModifier</summary>
-
-| Mod name & Description | Visual Example |
-| :-: | :-: |
-| **_flip_**<br><br>Swaps all columns with the<br>opposite direction's column.| <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/bb73e328-f6e2-48c7-b1f4-420296c83ec5" />|
-| **_invert_**<br><br>Swaps columns with the<br>column to the side of it.| <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/b5866f26-eabd-41d8-97ab-c65cb886c175" /> |
-
-***
-</details>
-
-<details>
-<summary>InfinitePathModifier</summary>
-
-| Mod name & Description | Visual Example |
-| :-: | :-: |
-| **_infinite_**<br><br>Makes the notes follow a path resembling<br> an infinity sign. | <img width=auto height=auto alt="ezgif-13ec39d0c5bb1a5e" src="https://github.com/user-attachments/assets/aff8cad9-2bed-4cab-981d-08aef7a8cafa" />|
 </details>
