@@ -9,27 +9,24 @@ While Nightmare Vision is a fork of Psych Engine 0.5.2h, the codebase has been h
 | Character Editor     |<img width=auto height=auto alt="char psych" src="https://github.com/user-attachments/assets/f9645c53-c1e0-4772-a985-45e144ed31d7" />|<img width=auto height=auto alt="NMV Character Editor (indev)" src="https://github.com/user-attachments/assets/6fe3b86a-5e31-4d00-b088-32d2c94f14e6" />|
 | Song Metadata Editor |      N/A     |<img width=auto height=auto alt="NMV Metadata Editor (indev)" src="https://github.com/user-attachments/assets/f417715b-c55f-42be-8f8a-50edb671fbcb" />|
 ***
-# Other Differences and Features
-Nightmare Vision has a myriad of other differences & features that set it apart from Psych Engine. To list a few:
+# Other Features and Improvements
+Nightmare Vision has a myriad of other differences that set it apart from Psych Engine. To list a few:
 
-## Differences
-* Improved input system
+## Improvements
+* New input system (with native gamepad support)
+* BetterTextureAtlas support via [flixel-animate](https://github.com/MaybeMaru/flixel-animate)
 * Optimized memory usage
-* Improved texture atlas support via flixel-animate
 * Uses base game's optimized libraries
-## Features
-
-* Scriptable objects (including but not limited to)
+## New Features
+* Scriptable objects via Hscript (including but not limited to)
   * Custom menus and HUDs
   * Characters
   * Notes and note skins
   * Stages
   * Song events
-  * See [Scripting](https://github.com/NMVTeam/NightmareVision/wiki/Scripting) for more information.
+  * See [Scripting](https://github.com/NMVTeam/NightmareVision/wiki/Scripting) for more information
 * Robust and advanced modcharting system
-  * See [Modchart Modifiers](https://github.com/NMVTeam/NightmareVision/wiki/Modcharts----Modifiers-(WIP)) for more information.
-
-still wiplol
+  * See [Modchart Modifiers](https://github.com/NMVTeam/NightmareVision/wiki/Modcharts----Modifiers-(WIP)) for more information
 
 
 
