@@ -18,10 +18,16 @@ Nightmare Vision has a myriad of other differences & features that set it apart 
 * Improved texture atlas support via flixel-animate
 * Uses base game's optimized libraries
 ## Features
+
 * Scriptable objects (including but not limited to)
-  * Characters, notes, note skins, stages, events, etc
-* Custom menus and HUDs via scripting
+  * Custom menus and HUDs
+  * Characters
+  * Notes and note skins
+  * Stages
+  * Song events
+  * See [Scripting](https://github.com/NMVTeam/NightmareVision/wiki/Scripting) for more information.
 * Robust and advanced modcharting system
+  * See [Modchart Modifiers](https://github.com/NMVTeam/NightmareVision/wiki/Modcharts----Modifiers-(WIP)) for more information.
 
 still wiplol
 
