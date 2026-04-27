@@ -28,5 +28,3 @@ Nightmare Vision has a myriad of other differences that set it apart from Psych 
 * Robust and advanced modcharting system
   * See [Modchart Modifiers](https://github.com/NMVTeam/NightmareVision/wiki/Modcharts----Modifiers-(WIP)) for more information
 
-
-
