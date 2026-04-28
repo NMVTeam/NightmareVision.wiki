@@ -13,7 +13,7 @@ The file structure in Nightmare Vision has been reorganized to be more concise a
 Some notable differences are:
 | Psych Engine | Nightmare Vision |
 |--------------|------------------|
-|<pre>YourMod<br>├── characters<br>├── data<br>│   ├── your-song(json)<br>├── images<br>│   └── icons<br>├── scripts<br>├── songs<br>│   └── your-song(ogg)<br>└── stages<br>    └── your-stage</pre> | <pre>YourMod<br>├── data<br>│   ├── events<br>│   ├── noteskins<br>│   ├── notetypes<br>│   └── weeks<br>├── images<br>│   └── ui<br>│       └── icons<br>├── scripts<br>│   ├── states<br>│   └── substates<br>├── songs<br>│   └── your-song<br>│       ├── audio<br>│       └── charts<br>└── stages<br>    └── your-stage</pre> |
+|<pre>YourMod<br>├── characters<br>├── data<br>│   ├── your-song(json)<br>├── images<br>│   └── icons<br>├── scripts<br>├── songs<br>│   └── your-song(ogg)<br>└── stages<br>    └── your-stage.lua<br>    └── your-stage.json</pre> | <pre>YourMod<br>├── data<br>│   ├── events<br>│   ├── noteskins<br>│   ├── notetypes<br>│   └── weeks<br>├── images<br>│   └── ui<br>│       └── icons<br>├── scripts<br>│   ├── states<br>│   └── substates<br>├── songs<br>│   └── your-song<br>│       ├── audio<br>│       └── charts<br>└── stages<br>    └── your-stage</pre> |
 
 If you want a more detailed view of NMV's file structure, please see [Basic Set-up: File Organization](https://github.com/NMVTeam/NightmareVision/wiki/Basic-Set%E2%80%90up#file-organization).
 
