@@ -16,6 +16,20 @@ Below are dropdowns containing information on existing modifiers with the modcha
 ## Positioning
 
 <details>
+<summary>Basic Positioning</summary>
+
+| Mod name & Description | Visual Example |
+| :-: | :-: |
+| **_transformX_**<br><br>Moves X position of playfield<br>based on modifier value.<br><br>Image has **_transformX_** at 100 on field 0.<br>Field 1 is unchanged. | <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/ab4d1bb1-9dd2-4f13-8091-96e73a38c3b2" /> |
+| **_transformY_**<br><br>Moves Y position of playfield<br>based on modifier value.<br><br>Image has **_transformY_** at 100 on field 0.<br>Field 1 is unchanged. | <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/ab8fa331-a9ce-4897-8ad9-29e48d6ab912" /> |
+| **_transformZ_**<br><br>Moves Z position of playfield<br>based on modifier value.<br><br>Image has **_transformZ_** at 0.1 on field 0.<br>Field 1 is unchanged. | <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/181b806b-d3ea-402a-a0f4-42fbaa2e35ec" /> |
+
+> Mods above allow you to specify modifiers on specific IDs.<br>Use `transform${ID}X`, `transform${ID}Y` or `transform${ID}Z` for such.<br><br>
+For example, setting `transform1X` to `50` will move the down note to the left by 50 pixels.
+
+</details>
+
+<details>
 <summary>Column / Field Swap</summary>
 
 | Mod name & Description | Visual Example |
@@ -35,7 +49,7 @@ Below are dropdowns containing information on existing modifiers with the modcha
 | **_drunk_**<br><br>Moves the notes left and right on<br>a cosine wave.<br><br>You can use <br>**_drunkSpeed_**, **_drunkPeriod_**, and **_drunkOffset_**<br>to adjust the corresponding values.| <img width=auto height=auto alt="ezgif-1e2c4a9f2d4f6621" src="https://github.com/user-attachments/assets/38a4c6c3-aeae-403a-87e6-b99f8a3f3f93" /> |
 | **_tipsy_**<br><br>Moves the notes up and down on<br>a cosine wave.<br><br>You can use <br>**_tipsySpeed_** & **_tipsyOffset_**<br>to adjust the corresponding values. |<img width=auto height=auto alt="ezgif-1c5761a09f397733" src="https://github.com/user-attachments/assets/09a54a61-a5f6-4415-922e-d50a820b40f1" />|
 | **_tipZ_**<br><br>Moves the notes up and down on the Z axis<br>on a cosine wave.<br><br>You can use<br>**_tipZSpeed_** & **_tipZOffset_**<br>to adjust the corresponding values. |<img width=auto height=auto alt="ezgif-1c0b1d727608b7b3" src="https://github.com/user-attachments/assets/2011cd0c-301d-4d3c-9830-cefaf145dfbd" />|
-| **_beat_**<br><br>Moves the fields left & right to<br>the beat of the song.|<img width=auto height=auto alt="ezgif-10af29e9f9c2a1ed" src="https://github.com/user-attachments/assets/f70f8232-a34d-42f5-8ecf-2e0c540f49b6" />|
+| **_beat_**<br><br>Moves the fields left & right to<br>the beat of the song.| <img width=auto height=auto alt="ezgif-76f1cc94d8065e1d" src="https://github.com/user-attachments/assets/a776c0de-f5f8-466c-bda4-92b89637de1d" />|
 ***
 </details>
 
@@ -89,7 +103,7 @@ For example, setting `centerrotate1X` to `(90 * FlxAngle.TO_RAD)` will rotate th
 
 ## Visibility & Scale
 <details>
-<summary>Dropdown for the sake of organizing.. sorry...</summary>
+<summary>Alpha</summary>
 
 | Mod name & Description | Visual Example |
 | :-: | :-: |
@@ -101,6 +115,26 @@ For example, setting `centerrotate1X` to `(90 * FlxAngle.TO_RAD)` will rotate th
 | **_blink_**<br><br>Stealth value fades in and out,<br>simulating a "blink" in and out of<br>visibility.| <img width=auto height=auto alt="ezgif-11826340d619bb1b" src="https://github.com/user-attachments/assets/1cc0001e-4297-40bf-aa34-2340e9c1e11e" />|
 
 > Mods above allow you to specify modifiers on specific IDs.<br>Simply append the note ID to the end of either `alpha`, `noteAlpha`, `dark`, `noteSplashAlpha` or `sustainSplashAlpha` for it to work properly.<br> Example, setting `noteAlpha2` to 1 will make the down arrow invisible.
+</details>
+
+<details>
+<summary>Scale</summary>
+
+| Mod name & Description | Visual Example |
+| :-: | :-: |
+| **_mini_**<br><br>Scales down all field<br>objects by mod value.| <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/dcb39399-e579-4294-938e-3d5eb7242f60" /> |
+| **_miniX_**<br><br>Scales down X scale of<br>all playfield objects by mod value.<br><br>The mod **_squish_** does<br>the inverse of miniX, scaling _up_ by<br>mod value instead of down. | <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/97cd5e1b-c97e-4aec-88de-9db430862545" />|
+| **_miniY_**<br>(aka **_stretch_**)<br><br>Scales down X scale of<br>all playfield objects by mod value. | <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/2decfd99-6b6f-4e25-a76e-616de17d5f51" />|
+| **_receptorScaleX_** & **_receptorScaleY_**<br><br>Scales receptor graphics by mod value.<br><br>Example uses *receptorScaleX* | <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/a922da04-75c4-4732-8609-198524ad96cf" /> |
+| **_noteScaleX_** & **_noteScaleY_**<br><br>Scales note graphics by mod value.<br><br>Example uses *noteScaleX* | <img width=auto height=auto alt="image" src="https://github.com/user-attachments/assets/ae19ae09-ffca-4194-bd7c-f863576c35f3" /> |
+| **_noteSplashScaleX_** & **_noteSplashScaleY_**<br><br>Scales note splash graphics by mod value. | i didnt feel like getting an example, i feel like this is self explanatory |
+| **_sustainSplashScaleX_** & **_sustainSplashScaleY_**<br><br>Scales sustain splash graphics by mod value. | |
+
+> All mods above have the specified mod at the value `0.5` on Field 0.
+> <br>Field 1 was intentionally left untouched to provide a comparison.
+> Mods above allow you to specify modifiers on specific IDs.<br>Use `mini${ID}X`, `noteSplash${ID}ScaleX`, `receptor${ID}ScaleX`, `note${ID}ScaleX` for such.<br><br>
+For example, setting `noteSplash1ScaleX` to `0.5` will scale the down note splash by 0.5.
+
 </details>
 
 ## Path Modifiers
@@ -127,6 +161,5 @@ For example, setting `centerrotate1X` to `(90 * FlxAngle.TO_RAD)` will rotate th
 | :-: | :-: |
 | **_infinite_**<br><br>Makes the notes follow a path<br>resembling an infinity sign. | <img width=auto height=auto alt="ezgif-13ec39d0c5bb1a5e" src="https://github.com/user-attachments/assets/aff8cad9-2bed-4cab-981d-08aef7a8cafa" /> |
 | **_receptorScroll_**<br><br>Scrolls the playfield up & down<br>and leaves the notes static, creating a<br>sort of "inverse" of the note scrolling.<br><br>Heavily recommend you combine this with the<br>**_sudden_** modifier to limit the amount of notes<br>visible on screen at once.<br>(sudden is used in the example to the right) | <img width=auto height=auto alt="ezgif-32cb0adeaa7ebccc" src="https://github.com/user-attachments/assets/39e31b39-2c62-4e63-9a29-030baa984c4f" /> |
-| **_
 
 </details>
